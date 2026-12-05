@@ -17,5 +17,6 @@
   "disable_youtube": false,
   "disable_instagram": false,
   "disable_facebook": false,
-  "disable_udemy": false
+  "disable_udemy": false,
+  "device_overrides": {}
 }
