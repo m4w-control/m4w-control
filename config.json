@@ -4,9 +4,7 @@
   "min_version": "",
   "announcement": "",
   "engine_update_enabled": false,
-  "engine_update_devices": [
-    "XVNO2FIG"
-  ],
+  "engine_update_devices": [],
   "ads_enabled": false,
   "ad_banner_text": "",
   "ad_banner_url": "",
@@ -19,11 +17,5 @@
   "disable_facebook": false,
   "disable_udemy": false,
   "disable_coursera": false,
-  "device_overrides": {
-    "YULRLFRD": {
-      "blocked": false,
-      "disabled_sources": [],
-      "engine_update": false
-    }
-  }
+  "device_overrides": {}
 }
