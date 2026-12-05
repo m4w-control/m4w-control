@@ -18,5 +18,6 @@
   "disable_instagram": false,
   "disable_facebook": false,
   "disable_udemy": false,
+  "disable_coursera": false,
   "device_overrides": {}
 }
