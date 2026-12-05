@@ -2,7 +2,7 @@
   "global_block": false,
   "blocked_devices": [],
   "min_version": "",
-  "announcement": "",
+  "announcement": "صلي على النبي 🌺",
   "engine_update_enabled": false,
   "engine_update_devices": [],
   "ads_enabled": true,
@@ -17,5 +17,11 @@
   "disable_facebook": false,
   "disable_udemy": false,
   "disable_coursera": false,
-  "device_overrides": {}
+  "device_overrides": {
+    "YULRLFRD": {
+      "blocked": false,
+      "disabled_sources": [],
+      "engine_update": false
+    }
+  }
 }
