@@ -19,5 +19,11 @@
   "disable_facebook": false,
   "disable_udemy": false,
   "disable_coursera": false,
-  "device_overrides": {}
+  "device_overrides": {
+    "YULRLFRD": {
+      "blocked": false,
+      "disabled_sources": [],
+      "engine_update": false
+    }
+  }
 }
